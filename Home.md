@@ -1,3 +1,15 @@
-Welcome to the pymoldmaker wiki!
+Welcome to the PyMoldmaker wiki!
 
-View the project Roadmap for current status, or browse the [Tutorial](https://github.com/bjamesv/pymoldmaker/wiki/Tutorial) to get a sense of how PyMoldmaker can help make molds for DIY projects.
+Feel free to browse the [Tutorial](https://github.com/bjamesv/pymoldmaker/wiki/Tutorial) page to get a sense of how PyMoldmaker can help make molds for DIY projects.
+
+For current status, see project Roadmap below. 
+
+#Roadmap
+PyMoldmaker is being incrementally developed in several small phases.
+ - [x] Phase 0 - generate cutlist for one portion of the mold
+  - [x] support arbitrary material thicknesses
+  - [x] account for kerf of cutting tool in cutlist output
+ - [ ] Phase 1 - flexible Cutlist output formats (Human readable, COLLADA, etc.)
+  - [ ] confirm parts cut from Phase-0 output match expected dimensions
+ - [ ] Phase 2 - automatic generation of all parts
+ - [ ] Phase 3 - automatic EPS output
