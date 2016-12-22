@@ -1,6 +1,6 @@
 Welcome to the PyMoldmaker wiki!
 
-Feel free to browse the [Tutorial](https://github.com/bjamesv/pymoldmaker/wiki/Tutorial) page to get a sense of how PyMoldmaker can help make molds for DIY projects.
+Feel free to browse the [Tutorial](https://github.com/bjamesv/pymoldmaker#pymoldmaker-tutorial) page to get a sense of how PyMoldmaker can help make molds for DIY projects.
 
 For current status, see project Roadmap below. 
 
